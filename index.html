@@ -3,39 +3,180 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Arca — Support</title>
+<title>Arca — two people, one picture of the money</title>
+<meta name="description" content="Arca builds one household ledger out of the bank messages you and your partner already get. Two phones, paired directly. No account, no server, and nothing financial ever leaves either device.">
+<meta property="og:title" content="Arca — two people, one picture of the money">
+<meta property="og:description" content="A couples expense tracker with no account and no server. The AI reads your bank SMS on the phone itself.">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://eshwarne.github.io/arca/">
 <style>
-  :root { --canvas:#0C0B09; --ink:#EDE7DA; --dim:#8F8A7E; --gold:#C9A961; --hairline:#2A2822; }
-  * { margin:0; padding:0; box-sizing:border-box; }
-  body { background:var(--canvas); color:var(--ink); font:17px/1.65 -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif; }
-  main { max-width:680px; margin:0 auto; padding:64px 24px 96px; }
-  .kicker { color:var(--gold); font-size:12px; letter-spacing:.35em; text-transform:uppercase; }
-  h1 { font-family:Georgia, "Times New Roman", serif; font-weight:500; font-size:40px; margin:12px 0 24px; }
-  h2 { font-family:Georgia, serif; font-weight:500; font-size:24px; margin:44px 0 12px; }
-  p { margin:12px 0; }
-  .dim { color:var(--dim); }
-  a { color:var(--gold); }
-  hr { border:none; border-top:1px solid var(--hairline); margin:48px 0; }
+  :root{
+    --canvas:#0C0B09; --raised:#161512; --ink:#EDE7DA; --dim:#8F8A7E;
+    --gold:#C9A961; --gold-soft:#E8D4A0; --hairline:#2A2822;
+  }
+  *{margin:0;padding:0;box-sizing:border-box}
+  html{scroll-behavior:smooth}
+  body{background:var(--canvas);color:var(--ink);
+    font:17px/1.65 -apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,sans-serif;
+    -webkit-font-smoothing:antialiased;text-rendering:optimizeLegibility}
+  main{max-width:720px;margin:0 auto;padding:0 24px}
+  .kicker{color:var(--gold);font-size:12px;letter-spacing:.35em;text-transform:uppercase}
+  h1{font-family:Georgia,"Times New Roman",serif;font-weight:500;
+    font-size:clamp(32px,5.5vw,46px);line-height:1.2;margin:18px 0 20px;letter-spacing:-.01em}
+  h2{font-family:Georgia,serif;font-weight:500;font-size:25px;margin:0 0 16px;letter-spacing:-.01em}
+  h3{font-size:15px;font-weight:600;color:var(--gold-soft);margin-bottom:6px;letter-spacing:.01em}
+  p{margin:12px 0}
+  .lede{font-size:19px;color:var(--dim);max-width:34em}
+  .dim{color:var(--dim)}
+  a{color:var(--gold)}
+  header{padding:88px 0 56px}
+  section{padding:52px 0;border-top:1px solid var(--hairline)}
+  .cta{display:inline-block;margin-top:34px;padding:14px 32px;border-radius:999px;
+    background:linear-gradient(135deg,var(--gold-soft),var(--gold));color:#0C0B09;
+    font-weight:600;text-decoration:none;font-size:16px}
+  .cta:hover{opacity:.9}
+  .under{display:block;margin-top:14px;font-size:13.5px;color:var(--dim)}
+  .grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(248px,1fr));gap:14px;margin-top:4px}
+  .tile{background:var(--raised);border:1px solid var(--hairline);border-radius:18px;padding:22px}
+  .tile p{font-size:15px;color:var(--dim);margin:0}
+  .label{background:var(--raised);border:1px solid var(--hairline);border-radius:18px;
+    padding:24px 26px;margin-top:4px}
+  .label dl{display:grid;grid-template-columns:auto 1fr;gap:10px 18px;
+    font-size:15px;margin-top:14px}
+  .label dt{color:var(--gold-soft);white-space:nowrap}
+  .label dd{color:var(--dim)}
+  .plain{border-left:2px solid var(--gold);padding-left:18px;margin:4px 0 0;color:var(--dim)}
+  .plain strong{color:var(--ink);font-weight:600}
+  footer{padding:44px 0 72px;border-top:1px solid var(--hairline);font-size:14px;color:var(--dim)}
+  footer a{text-decoration:none}
+  @media (max-width:520px){
+    header{padding:60px 0 44px}
+    .label dl{grid-template-columns:1fr;gap:2px 0}
+    .label dd{margin-bottom:10px}
+  }
 </style>
 </head>
 <body>
 <main>
-  <p class="kicker">Arca</p>
-  <h1>Support</h1>
-  <p>Arca is a fully on-device expense tracker for India — it reads the bank and UPI SMS your
-  phone already receives and turns them into a private ledger. No server, no account, and your
-  financial data never leaves your iPhone.</p>
 
-  <h2>Get help</h2>
-  <p>Write to <a href="mailto:nishacodes@gmail.com">nishacodes@gmail.com</a> — include your app
-  version (Settings&nbsp;→&nbsp;About) and what you expected to happen. TestFlight users can
-  also send a screenshot straight from TestFlight.</p>
+  <header>
+    <p class="kicker">Arca</p>
+    <h1>Two people.<br>One picture of the money.<br>Nothing leaves either phone.</h1>
+    <p class="lede">Arca pairs with your partner phone to phone — no account, no cloud, no server
+    in between — and builds one household ledger out of the bank messages you both already get.</p>
+    <a class="cta" href="https://apps.apple.com/in/app/arca-couples-expense-tracker/id6794669941">Download on the App&nbsp;Store</a>
+    <span class="under">Free, with no in-app purchases · iPhone, iOS&nbsp;26 or later · India first</span>
+  </header>
 
-  <h2>Privacy</h2>
-  <p>The whole story, exhaustively: <a href="privacy.html">Privacy Policy</a>.</p>
+  <section>
+    <h2>How two phones share a ledger</h2>
+    <div class="grid">
+      <div class="tile">
+        <h3>Pair by scanning a code</h3>
+        <p>No account, no invite email, no phone number. One phone shows a code, the other reads it.</p>
+      </div>
+      <div class="tile">
+        <h3>You, Them, Us</h3>
+        <p>One switch moves the whole app between your money, your partner's, and the household total.</p>
+      </div>
+      <div class="tile">
+        <h3>Each ledger stays its owner's</h3>
+        <p>Your partner's ledger arrives as a copy only they can change. Nobody edits anyone's books.</p>
+      </div>
+      <div class="tile">
+        <h3>Hand over a spend</h3>
+        <p>Your card paid for their flight. Reassign it in a tap and your charts stop counting it.</p>
+      </div>
+    </div>
+  </section>
 
-  <hr>
-  <p class="dim" style="font-size:14px">Arca — a product by Nisha. Built in India, for India.</p>
+  <section>
+    <h2>It logs itself</h2>
+    <p class="dim">Every rupee you spend already arrives as a bank message. Set Arca up once and
+    those messages turn themselves into a clean, categorised ledger — no screenshots, no
+    forwarding, no copy-and-paste. The reading is done by AI running on the iPhone itself:
+    Apple Intelligence where it exists, and a small model Arca downloads where it doesn't.
+    Message text is never sent anywhere to be understood.</p>
+  </section>
+
+  <section>
+    <h2>What the privacy label actually says</h2>
+    <div class="label">
+      <p>Most finance apps collect your financial history, your contacts, and an advertising
+      identifier. Here is Arca's entire App&nbsp;Store privacy label, in full:</p>
+      <dl>
+        <dt>Data Not Linked to You</dt><dd>Usage Data</dd>
+        <dt>Data Linked to You</dt><dd>— none —</dd>
+        <dt>Data Used to Track You</dt><dd>— none —</dd>
+      </dl>
+    </div>
+    <p class="plain"><strong>In plain words.</strong> That one line is anonymous product-interaction
+    counts — which screens get used, how often a feature runs, what category of error occurred.
+    It never includes an amount, a merchant, an account, or a word of any message, and a single
+    switch in Settings turns it off. No financial data appears on that label because none of it
+    is ever collected: it is on your phone, and that is the only place it exists.</p>
+    <p class="dim">The app opens exactly two kinds of connection in its life — downloading its
+    own AI model, if you ask for it, and finding your partner's phone on your own network. There
+    is no Arca server for it to call. The <a href="privacy.html">privacy policy</a> says all of
+    this again, exhaustively.</p>
+  </section>
+
+  <section>
+    <h2>Two things it deliberately does not do</h2>
+    <div class="grid">
+      <div class="tile">
+        <h3>It does not split bills</h3>
+        <p>There is no "who owes whom", no settle-up, no IOU balance. Arca answers where the
+        household's money went — not what you owe each other.</p>
+      </div>
+      <div class="tile">
+        <h3>It syncs in person, not over the internet</h3>
+        <p>Two phones catch up when they can see each other on the same network. That is the
+        price of having no server, and it is the whole point.</p>
+      </div>
+    </div>
+  </section>
+
+  <section>
+    <h2>Also in the app</h2>
+    <div class="grid">
+      <div class="tile">
+        <h3>Budgets that match your month</h3>
+        <p>Set the cycle to the day you are actually paid. Envelopes per category, and trip
+        budgets for the days that smear across them.</p>
+      </div>
+      <div class="tile">
+        <h3>Commitments, guarded</h3>
+        <p>Arca learns your EMIs, SIPs and subscriptions from your own messages, and says when
+        one is about to leave — or quietly didn't.</p>
+      </div>
+      <div class="tile">
+        <h3>Your data, your exit</h3>
+        <p>Export the whole vault to a file whenever you like. Delete everything with one tap.</p>
+      </div>
+      <div class="tile">
+        <h3>Locked behind Face ID</h3>
+        <p>An optional app lock keeps the ledger closed until it's you.</p>
+      </div>
+    </div>
+  </section>
+
+  <section id="support">
+    <h2>Support</h2>
+    <p class="dim">Report a problem or ask a question by
+    <a href="https://github.com/eshwarne/arca/issues/new">opening an issue on GitHub</a> —
+    include your app version (Settings&nbsp;→&nbsp;About) and what you expected to happen.
+    Every issue gets a reply from the person who built the app.</p>
+    <p class="dim" style="font-size:14.5px">Issues are public, so please leave out anything you
+    would not post in the open — we never need a screenshot of your ledger, an account number,
+    or the text of a bank message to help you.</p>
+  </section>
+
+  <footer>
+    <p><a href="privacy.html">Privacy policy</a> · <a href="#support">Support</a></p>
+    <p style="margin-top:8px">Arca — built in India, for India.</p>
+  </footer>
+
 </main>
 </body>
 </html>
